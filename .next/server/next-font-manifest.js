@@ -1,1 +1,1 @@
-self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/home/user/studio/src/app/layout\":[\"static/media/58f662ed5ba12a72-s.p.woff2\",\"static/media/c3f6eb667c0186c5-s.p.woff2\",\"static/media/a88c13d5f58b71d4-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{},\"appUsingSizeAdjust\":false,\"pagesUsingSizeAdjust\":false}"

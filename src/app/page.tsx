@@ -64,7 +64,7 @@ export default function DashboardPage() {
     <div className="flex flex-col gap-8">
       <div className="relative -m-4 sm:-m-6 overflow-hidden rounded-none sm:rounded-xl shadow-lg">
         <Image
-          src="https://picsum.photos/seed/hero-farmer/1200/400"
+          src="/assets/wheat.jpg"
           width={1200}
           height={400}
           alt="Farmer using a smartphone in a field"
